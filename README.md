@@ -1,5 +1,7 @@
 # TikTok and Google app review: problems you may run into, and platform rules to check
 
+![TikTok and Google review problems](cover.png)
+
 Hi everyone. Getting an app approved by TikTok or Google is easy to get wrong. Here is what to prepare, from the demo videos to the screens and permissions, so you don't lose weeks on a second try.
 
 While building our plugins, we also found mistakes: places where we did not follow the rules of **LinkedIn, Xero, QuickBooks, WhatsApp, Meta, Google Search Console, Klaviyo, Mailchimp, Omnisend, eBay or Supabase**.
